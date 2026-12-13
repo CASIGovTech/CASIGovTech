@@ -1,7 +1,3 @@
-
-![CASI GovTech - Tecnologia a serviço da gestão pública](./casi-banner.png)
-
-
 <div align="center">
 
 ![CASI GovTech](./casi-banner.png)
