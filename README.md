@@ -4,19 +4,19 @@
 
 <div align="center">
 
-
-<div align="center">
-
-![CASI GovTech — Consultoria, Assessoria, Social e Informática. Tecnologia, inteligência e inovação a serviço da gestão pública.](./casi-banner.png)
+![CASI GovTech](./casi-banner.png)
 
 # CASI GovTech
 
 ![GovTech](https://img.shields.io/badge/GOVTECH-1C3868?style=flat-square)
 ![Brasil](https://img.shields.io/badge/BRASIL-25C96F?style=flat-square)
-![Gestão Pública](https://img.shields.io/badge/GESTÃO_PÚBLICA-1C3868?style=flat-square)
+![Gestão Pública](https://img.shields.io/badge/GEST%C3%83O_P%C3%9ABLICA-1C3868?style=flat-square)
 
 </div>
+
 ---
+
+
 
 ## Quem somos
 
