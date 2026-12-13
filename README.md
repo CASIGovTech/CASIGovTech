@@ -114,6 +114,14 @@ A CASI GovTech orienta sua atuação pelos princípios de:
 
 ---
 
+## Conheça a CASI GovTech
+
+- [Ecossistema de produtos e soluções](docs/ECOSSISTEMA.md)
+- [Princípios de engenharia e experiência digital](docs/PRINCIPIOS.md)
+- [Informações e orientações de contato](docs/CONTATO.md)
+
+---
+
 ## Contato institucional
 
 **CASI – Consultoria, Assessoria, Social e Informática**
